@@ -1,0 +1,7 @@
+{
+  "name": "OjekGo - Ojek Online App",
+  "description": "A comprehensive mobile ride-hailing application with order tracking, driver matching, and digital payment integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
